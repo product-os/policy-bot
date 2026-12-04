@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update alpine Docker tag to v3.25
+      hash: f1bbf87a4d4d72a68b8a7af76682621d1d929935
+      body: |
+        Update alpine from 3.24 to 3.25
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.0.522
+  title: ""
+  date: 2026-12-04T02:45:57.814Z
+- commits:
     - subject: Update src digest to 8158ccd
       hash: ad50e017a02aba55903288b74398d6f462064bee
       body: |
