@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update src digest to b02766d
+      hash: c3ef77a56fcf4aeb6a611a37e44130b26b0cbd56
+      body: |
+        Update src
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.0.526
+  title: ""
+  date: 2026-12-07T23:42:09.209Z
+- commits:
     - subject: Update src digest to 95aef1a
       hash: 5b6d7bb64fb75bc010da1b1afc7edebe6bb2fc1a
       body: |
