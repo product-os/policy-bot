@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update src digest to 438800f
+      hash: 2f7d2846ffe87c6c1e1b48ad8b4cd46d28d097f4
+      body: |
+        Update src
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.0.536
+  title: ""
+  date: 2026-12-16T12:44:37.311Z
+- commits:
     - subject: Update alpine:3.25 Docker digest to deacde4
       hash: 79e916dd237d46d5b89140c1c9f7e4db7e364d17
       body: |
